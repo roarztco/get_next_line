@@ -74,7 +74,7 @@ int	main(void)
 }
 ```
 
-## Resources
+## Resou
 
 - `man 2 read`
 - Static variables : https://www.geeksforgeeks.org/c/static-variables-in-c/
