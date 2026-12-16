@@ -6,7 +6,7 @@
 /*   By: rghomari <rghomari@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 21:04:40 by rghomari          #+#    #+#             */
-/*   Updated: 2026/12/16 11:13:09 by rghomari         ###   ########.fr       */
+/*   Updated: 2026/12/16 11:13:29 by rghomari         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ size_t	calculate_line(char *stash)
 		i++;
 	if (stash[i] == '\n')
 		i++;
-	return (i);
+	return (i
 }
 
 char	*ft_extract_line(char *stash)
