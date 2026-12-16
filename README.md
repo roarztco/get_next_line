@@ -83,4 +83,4 @@ int	main(void)
 
 ### Use of AI
 
-AI was used to help me understand concepts like static variables, to debug my code, and to fix norminette errors.
+AI was used to help me understand concepts like static variables, to debug my code, and to fix norminette errors
